@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T10:40:20.437Z",
+  "ordersCount": 25,
+  "channelSummary": {
+    "线下": {
+      "revenueCents": 48830,
+      "orderCount": 21
+    },
+    "Square线上": {
+      "revenueCents": 12870,
+      "orderCount": 4
+    }
+  },
+  "totalRevenueCents": 61700
+}

@@ -1,0 +1,35 @@
+共拉取到 25 笔已完成订单
+
+=========== 2026-12-02 商品销量汇总 ===========
+
+【商品数量汇总(按渠道拆分)】
+
+-- Fish --
+  Hake Small  合计 14  (线下: 14)
+  Shark  合计 4  (线下: 2, Square线上: 2)
+  Hake Large  合计 4  (线下: 3, Square线上: 1)
+  Goldband Snapper  合计 4  (线下: 3, Square线上: 1)
+  Silver Whiting  合计 2  (线下: 2)
+  Barramundi  合计 2  (Square线上: 1, 线下: 1)
+
+-- Old Favourites --
+  Potato Scallop  合计 6  (线下: 6)
+  Dim Sim  合计 2  (线下: 2)
+  Chiko Roll  合计 1  (线下: 1)
+
+-- Seafood --
+  Squid Ring  合计 34  (线下: 28, Square线上: 6)
+  Prawns  合计 10  (线下: 10)
+  Crab Sticks  合计 6  (线下: 6)
+  Sea Scallops  合计 5  (线下: 5)
+
+-- Drinks --
+  Cans  合计 4  (线下: 4)
+  Pop-top  合计 1  (线下: 1)
+
+-- Something Sweet --
+  Pineapple Fritter  合计 3  (Square线上: 3)
+
+-- Extras --
+  Sauce portions  合计 4  (线下: 4)
+  Tartare Sauce Jar  合计 1  (Square线上: 1)

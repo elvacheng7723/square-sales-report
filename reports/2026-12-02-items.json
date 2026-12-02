@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02T10:40:20.437Z",
+  "ordersCount": 25,
+  "qtySummary": {
+    "Shark": {
+      "category": "Fish",
+      "byChannel": {
+        "线下": 2,
+        "Square线上": 2
+      },
+      "total": 4
+    },
+    "Potato Scallop": {
+      "category": "Old Favourites",
+      "byChannel": {
+        "线下": 6
+      },
+      "total": 6
+    },
+    "Dim Sim": {
+      "category": "Old Favourites",
+      "byChannel": {
+        "线下": 2
+      },
+      "total": 2
+    },
+    "Hake Small": {
+      "category": "Fish",
+      "byChannel": {
+        "线下": 14
+      },
+      "total": 14
+    },
+    "Hake Large": {
+      "category": "Fish",
+      "byChannel": {
+        "线下": 3,
+        "Square线上": 1
+      },
+      "total": 4
+    },
+    "Prawns": {
+      "category": "Seafood",
+      "byChannel": {
+        "线下": 10
+      },
+      "total": 10
+    },
+    "Sea Scallops": {
+      "category": "Seafood",
+      "byChannel": {
+        "线下": 5
+      },
+      "total": 5
+    },
+    "Squid Ring": {
+      "category": "Seafood",
+      "byChannel": {
+        "线下": 28,
+        "Square线上": 6
+      },
+      "total": 34
+    },
+    "Crab Sticks": {
+      "category": "Seafood",
+      "byChannel": {
+        "线下": 6
+      },
+      "total": 6
+    },
+    "Silver Whiting": {
+      "category": "Fish",
+      "byChannel": {
+        "线下": 2
+      },
+      "total": 2
+    },
+    "Goldband Snapper": {
+      "category": "Fish",
+      "byChannel": {
+        "线下": 3,
+        "Square线上": 1
+      },
+      "total": 4
+    },
+    "Pop-top": {
+      "category": "Drinks",
+      "byChannel": {
+        "线下": 1
+      },
+      "total": 1
+    },
+    "Cans": {
+      "category": "Drinks",
+      "byChannel": {
+        "线下": 4
+      },
+      "total": 4
+    },
+    "Barramundi": {
+      "category": "Fish",
+      "byChannel": {
+        "Square线上": 1,
+        "线下": 1
+      },
+      "total": 2
+    },
+    "Pineapple Fritter": {
+      "category": "Something Sweet",
+      "byChannel": {
+        "Square线上": 3
+      },
+      "total": 3
+    },
+    "Tartare Sauce Jar": {
+      "category": "Extras",
+      "byChannel": {
+        "Square线上": 1
+      },
+      "total": 1
+    },
+    "Chiko Roll": {
+      "category": "Old Favourites",
+      "byChannel": {
+        "线下": 1
+      },
+      "total": 1
+    },
+    "Sauce portions": {
+      "category": "Extras",
+      "byChannel": {
+        "线下": 4
+      },
+      "total": 4
+    }
+  },
+  "unknownItems": []
+}
