@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T14:57:56.506Z",
+  "ordersCount": 49,
+  "channelSummary": {
+    "线下": {
+      "revenueCents": 107220,
+      "orderCount": 40
+    },
+    "Square线上": {
+      "revenueCents": 25560,
+      "orderCount": 6
+    },
+    "Uber Eats": {
+      "revenueCents": 4500,
+      "orderCount": 2
+    },
+    "DoorDash": {
+      "revenueCents": 500,
+      "orderCount": 1
+    }
+  },
+  "totalRevenueCents": 137780
+}

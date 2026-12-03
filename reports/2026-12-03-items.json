@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T14:57:56.506Z",
+  "ordersCount": 49,
+  "qtySummary": {
+    "ICE TEA 500ml": {
+      "category": "Drinks",
+      "byChannel": {
+        "线下": 3
+      },
+      "total": 3
+    },
+    "Hake Large": {
+      "category": "Fish",
+      "byChannel": {
+        "线下": 15,
+        "Square线上": 2,
+        "Uber Eats": 1
+      },
+      "total": 18
+    },
+    "Pickled Onions(Jar)": {
+      "category": "Extras",
+      "byChannel": {
+        "线下": 2
+      },
+      "total": 2
+    },
+    "Hake Small": {
+      "category": "Fish",
+      "byChannel": {
+        "线下": 26,
+        "Square线上": 4
+      },
+      "total": 30
+    },
+    "Cans": {
+      "category": "Drinks",
+      "byChannel": {
+        "线下": 7,
+        "Uber Eats": 2
+      },
+      "total": 9
+    },
+    "Barramundi": {
+      "category": "Fish",
+      "byChannel": {
+        "Square线上": 1,
+        "线下": 3
+      },
+      "total": 4
+    },
+    "Goldband Snapper": {
+      "category": "Fish",
+      "byChannel": {
+        "线下": 3,
+        "Square线上": 1
+      },
+      "total": 4
+    },
+    "Squid Ring": {
+      "category": "Seafood",
+      "byChannel": {
+        "线下": 32,
+        "Square线上": 14
+      },
+      "total": 46
+    },
+    "Shark": {
+      "category": "Fish",
+      "byChannel": {
+        "Uber Eats": 1,
+        "线下": 3,
+        "Square线上": 4
+      },
+      "total": 8
+    },
+    "Prawns": {
+      "category": "Seafood Basket 拆分",
+      "byChannel": {
+        "Square线上": 4,
+        "线下": 8
+      },
+      "total": 12
+    },
+    "Sea Scallops": {
+      "category": "Seafood Basket 拆分",
+      "byChannel": {
+        "Square线上": 2,
+        "线下": 8
+      },
+      "total": 10
+    },
+    "Crab Sticks": {
+      "category": "Seafood Basket 拆分",
+      "byChannel": {
+        "Square线上": 5,
+        "线下": 4,
+        "DoorDash": 2
+      },
+      "total": 11
+    },
+    "Sauce portions": {
+      "category": "Extras",
+      "byChannel": {
+        "线下": 5,
+        "Square线上": 1
+      },
+      "total": 6
+    },
+    "Dim Sim": {
+      "category": "Old Favourites",
+      "byChannel": {
+        "线下": 6,
+        "Square线上": 2
+      },
+      "total": 8
+    },
+    "Silver Whiting": {
+      "category": "Fish",
+      "byChannel": {
+        "线下": 2
+      },
+      "total": 2
+    },
+    "Oysters": {
+      "category": "Seafood",
+      "byChannel": {
+        "线下": 1
+      },
+      "total": 1
+    },
+    "Potato Scallop": {
+      "category": "Old Favourites",
+      "byChannel": {
+        "线下": 4
+      },
+      "total": 4
+    },
+    "Onion Rings": {
+      "category": "Old Favourites",
+      "byChannel": {
+        "线下": 1
+      },
+      "total": 1
+    },
+    "Pineapple Fritter": {
+      "category": "Something Sweet",
+      "byChannel": {
+        "线下": 3,
+        "Square线上": 2
+      },
+      "total": 5
+    },
+    "Water Bottle": {
+      "category": "Drinks",
+      "byChannel": {
+        "线下": 3
+      },
+      "total": 3
+    },
+    "Tomato Sauce Jar": {
+      "category": "Extras",
+      "byChannel": {
+        "线下": 2
+      },
+      "total": 2
+    },
+    "Mussels": {
+      "category": "Seafood",
+      "byChannel": {
+        "线下": 6
+      },
+      "total": 6
+    },
+    "Bundaburg": {
+      "category": "Drinks",
+      "byChannel": {
+        "线下": 1
+      },
+      "total": 1
+    },
+    "Pickled Onions(Each)": {
+      "category": "Extras",
+      "byChannel": {
+        "线下": 2
+      },
+      "total": 2
+    },
+    "Chiko Roll": {
+      "category": "Old Favourites",
+      "byChannel": {
+        "线下": 1
+      },
+      "total": 1
+    }
+  },
+  "unknownItems": [
+    {
+      "name": "未命名商品",
+      "qty": 1,
+      "channel": "线下"
+    }
+  ]
+}
